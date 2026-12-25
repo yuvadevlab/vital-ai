@@ -14,7 +14,7 @@
 
 .dark,
 [data-theme="dark"],
-[data-theme="vitalai-dark"] {
+[data-theme="vital-ai-dark"] {
   --primaryForeground: var(--primary-foreground, oklch(0.14 0.02 125));
   --mutedForeground: var(--muted-foreground, oklch(0.65 0.015 265));
   --cardForeground: var(--card-foreground, oklch(0.97 0.005 265));

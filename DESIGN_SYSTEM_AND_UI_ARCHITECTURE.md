@@ -51,7 +51,7 @@ To maintain clean monorepo architecture and maximize code reuse across DevLab pr
 
 ## 3. Tier 1: Additions to Shared Ecosystem Package (`@yuva-devlab/ui`)
 
-These components contain **zero domain-specific health logic** and are fully reusable across DevLab products (`finai`, `orchestrai`, `vitalai`):
+These components contain **zero domain-specific health logic** and are fully reusable across DevLab products (`fin-ai`, `orchestr-ai`, `vital-ai`):
 
 ### 3.1 `<MultiRingGauge />`
 

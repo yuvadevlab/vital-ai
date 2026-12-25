@@ -18,7 +18,7 @@
 VitalAI is organized into strict package boundaries. Never leak side-effects across package boundaries:
 
 ```text
-vitalai/
+vital-ai/
 ├── apps/
 │   ├── web/                     # Next.js 15 App Router Frontend (Port 3004)
 │   └── api/                     # NestJS 11 GraphQL API & AI Engine Gateway (Port 4004)

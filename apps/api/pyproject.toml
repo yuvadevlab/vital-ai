@@ -1,5 +1,5 @@
 [project]
-name = "vitalai-api"
+name = "vital-ai-api"
 version = "0.2.0"
 description = "VitalAI — Enterprise AI Fitness & Health Coaching Backend"
 readme = "README.md"

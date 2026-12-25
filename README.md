@@ -19,7 +19,7 @@
 ## 2. System Architecture
 
 ```
-vitalai/
+vital-ai/
 ├── apps/
 │   ├── api/                    # Python 3.12+ Enterprise AI Core Engine (FastAPI + Pydantic v2)
 │   └── web/                    # High-Performance Kinetic Frontend (React 19 / TanStack / Next.js)
@@ -60,8 +60,8 @@ vitalai/
 
 ```bash
 # Clone and enter the repository
-git clone https://github.com/yuvadevlab/vitalai.git
-cd vitalai
+git clone https://github.com/yuvadevlab/vital-ai.git
+cd vital-ai
 
 # Install all dependencies across TypeScript and Python
 make install

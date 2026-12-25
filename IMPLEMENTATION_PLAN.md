@@ -40,7 +40,7 @@
 
 ### Phase 0: Workspace Foundation & CI Tooling (`STATUS: COMPLETED ✅`)
 
-- [x] Monorepo repository cloned from `https://github.com/yuvadevlab/vitalai.git`.
+- [x] Monorepo repository cloned from `https://github.com/yuvadevlab/vital-ai.git`.
 - [x] Root configuration: `package.json`, `pnpm-workspace.yaml`, `turbo.json`, `tsconfig.base.json`, `tsconfig.json`.
 - [x] ESLint 9 + TypeScript ESLint configured with the **hard 250-line rule** (`eslint.config.js`).
 - [x] Prettier & lint-staged automation (`.prettierrc`, `.prettierignore`).
@@ -105,10 +105,10 @@ _Goal_: Build the foundational TypeScript packages containing zero I/O and zero 
 
 ### Phase 2: Database & Persistence Layer (`STATUS: COMPLETED ✅`)
 
-_Goal_: Create the PostgreSQL (`vitalai_dev`) database schema and Prisma repository interfaces supporting the complete UI architecture extracted from `friendly-error-pages-99f72791`.
+_Goal_: Create the PostgreSQL (`vital-ai_dev`) database schema and Prisma repository interfaces supporting the complete UI architecture extracted from `friendly-error-pages-99f72791`.
 
 - [x] Create `packages/database/package.json`, `tsconfig.json`, `prisma.config.ts`, and `prisma/schema.prisma`.
-- [x] Configure PostgreSQL datasource with `DATABASE_URL=postgresql://localhost:5432/vitalai_dev?schema=public` (matching `finai_dev` & `orchestrai_dev`).
+- [x] Configure PostgreSQL datasource with `DATABASE_URL=postgresql://localhost:5432/vital-ai_dev?schema=public` (matching `finai_dev` & `orchestrai_dev`).
 - [x] Define PostgreSQL models with native UUIDs, Enums, and arrays:
   - `User`: Onboarding traits, caloric goals, activity level, available equipment (`availableEquipmentIds String[]`), SSO JIT provisioning support.
   - `HealthMemory`: Category, severity, active flag, blacklisted movements, blacklisted ingredients, diagnosedAt.
@@ -140,7 +140,7 @@ _Goal_: Build the NestJS 11 Fastify GraphQL API with Code-First schema resolutio
 | **Production**  | API Gateway (`apps/api`)  | `4014` | `http://localhost:4014` |
 | **Production**  | Web Frontend (`apps/web`) | `3014` | `http://localhost:3014` |
 
-> Guaranteed non-conflicting across DevLab platform daemons (`finai`: 3011/4011, `orchestrai`: 3012/4012, `devlab-portal`: 3010/4010, `devlab-logs`: 3013/4013, `devlab-guard`: 8000/8010, `incidentai`: 8001/8011). Production ops blueprint registered in `production/devlab-ops/config/apps/vitalai.env`.
+> Guaranteed non-conflicting across DevLab platform daemons (`fin-ai`: 3011/4011, `orchestr-ai`: 3012/4012, `devlab-portal`: 3010/4010, `devlab-logs`: 3013/4013, `devlab-guard`: 8000/8010, `incident-ai`: 8001/8011). Production ops blueprint registered in `production/devlab-ops/config/apps/vital-ai.env`.
 
 #### Task 3.1: Core Infrastructure & SSO Authentication (`apps/api`)
 

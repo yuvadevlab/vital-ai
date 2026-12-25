@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useCallback, useEffect, useMemo, useSyncExternalStore } from "react";
-import { VitalStorageKey } from "@vital-ai/shared-types";
+import { APP_ID, VitalStorageKey } from "@vital-ai/shared-types";
 import { ThemeContext, type Theme, type ResolvedTheme } from "./theme-context";
 
 const STORAGE_KEY = VitalStorageKey.THEME;
@@ -50,10 +50,10 @@ function applyToDOM(resolved: ResolvedTheme) {
   const root = document.documentElement;
   if (resolved === "dark") {
     root.classList.add("dark");
-    root.setAttribute("data-theme", "vitalai");
+    root.setAttribute("data-theme", APP_ID);
   } else {
     root.classList.remove("dark");
-    root.setAttribute("data-theme", "vitalai-light");
+    root.setAttribute("data-theme", `${APP_ID}-light`);
   }
 }
 

@@ -62,7 +62,7 @@ graph TD
 VitalAI operates as an industrial-grade polyglot monorepo orchestrating TypeScript (Frontend and Shared Type Contracts) and Python (Asynchronous AI Engine and Mathematical Periodization):
 
 ```
-vitalai/
+vital-ai/
 ├── apps/
 │   ├── api/                    # Python 3.12+ Enterprise AI Core Engine (FastAPI)
 │   └── web/                    # High-Performance Kinetic Frontend (React 19 / TanStack)

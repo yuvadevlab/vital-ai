@@ -1,5 +1,6 @@
 import React from "react";
 import type { Metadata } from "next";
+import { APP_ID } from "@vital-ai/shared-types";
 import { AppProviders } from "@/providers";
 import { appearanceScript } from "@/lib/appearance-script";
 import "./globals.css";
@@ -20,8 +21,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html
       lang="en"
       className="dark"
-      data-brand="vitalai"
-      data-theme="vitalai"
+      data-brand={APP_ID}
+      data-theme={APP_ID}
       suppressHydrationWarning
     >
       <head>

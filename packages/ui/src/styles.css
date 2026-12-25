@@ -6,7 +6,7 @@
 @layer dl-reset, dl-tokens, dl-base, dl-components, dl-layout, dl-utilities, dl-app;
 
 @import "@yuva-devlab/tokens/preset.css";
-@import "@yuva-devlab/tokens/themes/vitalai.css";
+@import "@yuva-devlab/tokens/themes/vital-ai.css";
 @import "@yuva-devlab/ui/styles.css";
 
 @import "./styles/reset.css";
@@ -29,8 +29,8 @@
 
 /* ── Unlayered Token Normalization ────────────────────────────────────────── */
 :root,
-[data-brand="vitalai"],
-[data-theme="vitalai"] {
+[data-brand="vital-ai"],
+[data-theme="vital-ai"] {
   --volt: var(--chart-volt, oklch(0.93 0.23 125));
   --cyan: var(--chart-cyan, oklch(0.87 0.15 200));
   --primaryForeground: var(--primary-foreground, oklch(0.12 0.02 128));
@@ -43,8 +43,8 @@
 
 .dark,
 [data-theme="dark"],
-[data-theme="vitalai"],
-[data-theme="vitalai-dark"] {
+[data-theme="vital-ai"],
+[data-theme="vital-ai-dark"] {
   --primaryForeground: var(--primary-foreground, oklch(0.14 0.02 125));
   --mutedForeground: var(--muted-foreground, oklch(0.65 0.015 265));
   --cardForeground: var(--card-foreground, oklch(0.97 0.005 265));

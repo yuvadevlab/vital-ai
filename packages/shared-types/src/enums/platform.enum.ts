@@ -4,6 +4,8 @@
  * @module @vital-ai/shared-types
  */
 
+import { APP_ID } from "../app.constants";
+
 export enum ConfigNamespace {
   BRANDING = "branding",
   HYPERTROPHY = "hypertrophy",
@@ -23,10 +25,12 @@ export enum SystemPromptSlug {
   SUPERVISOR_TRIAGE = "supervisor-triage",
 }
 
-export enum VitalStorageKey {
-  THEME = "vitalai-theme",
-  STORE = "vitalai",
-}
+export const VitalStorageKey = {
+  THEME: `${APP_ID}-theme`,
+  STORE: APP_ID,
+} as const;
+
+export type VitalStorageKey = (typeof VitalStorageKey)[keyof typeof VitalStorageKey];
 
 export enum AppRoutePath {
   HOME = "/",

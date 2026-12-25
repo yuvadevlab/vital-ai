@@ -1,4 +1,4 @@
-import { VitalStorageKey } from "@vital-ai/shared-types";
+import { APP_ID, VitalStorageKey } from "@vital-ai/shared-types";
 
 /**
  * appearanceScript
@@ -13,13 +13,13 @@ export const appearanceScript = `
     var stored = localStorage.getItem('${VitalStorageKey.THEME}');
     var isDark = stored === 'dark' || (!stored && window.matchMedia('(prefers-color-scheme: dark)').matches) || (stored === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
     
-    root.setAttribute('data-brand', 'vitalai');
+    root.setAttribute('data-brand', '${APP_ID}');
     if (isDark) {
       root.classList.add('dark');
-      root.setAttribute('data-theme', 'vitalai');
+      root.setAttribute('data-theme', '${APP_ID}');
     } else {
       root.classList.remove('dark');
-      root.setAttribute('data-theme', 'vitalai-light');
+      root.setAttribute('data-theme', '${APP_ID}-light');
     }
   } catch (e) {}
 })();

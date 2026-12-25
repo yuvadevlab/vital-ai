@@ -5,6 +5,7 @@
  * @module @vital-ai/shared-types
  */
 
+export * from "./app.constants";
 export * from "./enums";
 export * from "./contracts";
 export * from "./endpoints";

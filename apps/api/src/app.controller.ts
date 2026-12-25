@@ -7,6 +7,7 @@
 import { Controller, Get } from "@nestjs/common";
 import { ApiOperation, ApiResponse, ApiTags } from "@nestjs/swagger";
 import { Logger } from "@yuva-devlab/logger";
+import { APP_ID } from "@vital-ai/shared-types";
 import { PrismaService } from "./modules/prisma/prisma.service";
 
 /**
@@ -52,7 +53,7 @@ export class AppController {
     return {
       status: dbStatus === "connected" ? "ok" : "degraded",
       timestamp: new Date().toISOString(),
-      service: "vitalai-api",
+      service: `${APP_ID}-api`,
       version: "1.0.0",
       uptime: process.uptime(),
       database: dbStatus,

@@ -6,6 +6,7 @@
 
 import { Field, ObjectType, Query, Resolver } from "@nestjs/graphql";
 import { Logger } from "@yuva-devlab/logger";
+import { APP_ID } from "@vital-ai/shared-types";
 import { PrismaService } from "./modules/prisma/prisma.service";
 
 /**
@@ -58,7 +59,7 @@ export class AppResolver {
     return {
       status: dbStatus === "connected" ? "ok" : "degraded",
       timestamp: new Date().toISOString(),
-      service: "vitalai-api",
+      service: `${APP_ID}-api`,
       database: dbStatus,
     };
   }
